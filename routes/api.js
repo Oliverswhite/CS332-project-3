@@ -1,9 +1,10 @@
 "use strict";
 
 import express from "express";
+import authRouter from "./auth.mjs";
 
 const router = express.Router();
 
-// TODO add any endpoints or middleware functions here
+router.use("/", authRouter);
 
 export default router;
