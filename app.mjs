@@ -8,7 +8,7 @@ import session from 'express-session';
 import mongoStore from 'connect-mongo';
 
 import { initDb, getClient } from './models/db.mjs';
-import apiRouter from './routes/api.mjs';
+import apiRouter from './routes/api.js';
 
 const debug = debugModule('project3:app.mjs');
 
