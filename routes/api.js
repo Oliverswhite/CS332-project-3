@@ -2,7 +2,7 @@
 
 import express from "express";
 import authRouter from "./auth.mjs";
-import interactionsRouter from "./interactions.mjs";
+import interactionsRouter from "./interactions.js";
 
 const router = express.Router();
 

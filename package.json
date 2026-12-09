@@ -1,5 +1,6 @@
 {
     "name": "project3",
+    "type": "module",
     "version": "1.0.0",
     "description": "",
     "main": "app.mjs",
