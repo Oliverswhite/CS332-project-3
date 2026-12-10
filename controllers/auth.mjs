@@ -34,7 +34,10 @@ export async function login(req, res, next) {
         req.session.regenerate((err) => {
             if (err) return next(err);
             req.session.userId = user._id.toString();
-            res.json({ message: `Welcome, ${user.username}!` });
+            res.json({ 
+                message: `Welcome to slugfest!`,
+                username: user.username, 
+            });
         });
 
     } catch(e) {
